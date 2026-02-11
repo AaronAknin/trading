@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install:*)",
+      "Bash(gh auth:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
